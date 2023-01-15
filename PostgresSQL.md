@@ -14,6 +14,7 @@
  - \q quit
  - \l list all databases
  - \c change database
+ - \d describe (i.e. see what tables exist within a database)
 
 ## COMMANDS
 
@@ -22,5 +23,13 @@
 
  - create table <- CREATE TABLE table name(
 Column name + data type + constraints if any)
+
+ - DROP TABLE database1
+ - ALTER TABLE database1
+   ADD email VARCHAR(150);
+
+ - INSERT INTO person (first_name, last_name, gender, date_of_birth)
+VALUES("Anne", "smith", "FEMALE", DATE "yyyy-MM-DD");
+
 
 
