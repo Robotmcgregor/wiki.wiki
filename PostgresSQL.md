@@ -2,8 +2,25 @@
 
 ## Open SQL Shell
 
-Server [localhost]: enter url if connecting to a remote server, or hit enter for local installation
-Database [postgres]: hit enter
-Port[5432]: default port - defined at installation
-Username [postgres]: hit enter
-Password for user postgres: Enter admin password - defined at instalation
+1. Server [localhost]: enter url if connecting to a remote server, or hit enter for local installation. 
+1. Database [postgres]: hit enter
+1. Port[5432]: default port - defined at installation
+1. Username [postgres]: hit enter
+1. Password for user postgres: Enter admin password - defined at installation
+
+## Helpful commands
+
+ - \? help
+ - \q quit
+ - \l list all databases
+ - \c change database
+
+## COMMANDS
+
+ - create database <- CREATE DATABASE database1;
+ - delete database <- DROP DATABASE database1;
+
+ - create table <- CREATE TABLE table name(
+Column name + data type + constraints if any)
+
+
