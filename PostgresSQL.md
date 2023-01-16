@@ -29,7 +29,21 @@ Column name + data type + constraints if any)
    ADD email VARCHAR(150);
 
  - INSERT INTO person (first_name, last_name, gender, date_of_birth)
-VALUES("Anne", "smith", "FEMALE", DATE "yyyy-MM-DD");
+VALUES("Anne", "smith", "FEMALE", DATE "YYYY-MM-DD");
+
+
+## Selection commands
+
+display table <- SELECT * FROM person
+
+SELECT * FROM person WHERE count_of_birth('Chine', 'Brazil', 'Australia')
+ORDER BY count_of_birth;
+
+limit observations <- SELECT * FROM field_biomass LIMIT 10;
+
+limit and offset observations <- SELECT * FROM field_biomass OFFSET 5 LIMIT 5;
+
+or SELECT * FROM field_biomass OFFSET 5 FETCH FIRST 5 ROW ONLY;
 
 
 
