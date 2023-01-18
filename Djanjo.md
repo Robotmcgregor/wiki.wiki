@@ -1,0 +1,40 @@
+## Setting up a Django project
+1. Create a virtual environment with Django and psycopg2
+1. Activate environment
+1. In the Conda Powershell:
+   - cd to project folder
+   - django-admin startproject biomass
+   - python manage.py migrate - (You may not need to apply a migrate - migrating a database)
+   - python manage.py runserver
+
+### Configure PostgreSQL
+
+1. Within the projects settings.py file update the DATABASE dictionary.
+
+DATABASES = {
+    
+    'default': {
+        'ENGINE': 'django.db.backends.postgresql_psycopg2',
+        # 'NAME': 'postgres',
+        'NAME': 'biomass',
+        'USER':'postgres',
+        'PASSWORD':'password',
+        'HOST':'localhost',
+        'PORT':'', #set to default
+            
+    }
+}
+
+2. python manage.py migrate - to migrate updates to the database 
+3. python manage.py createsuperuser (admin)
+
+
+### Create an app within the Django application
+
+1. python manage.py startapp first_app
+
+
+## Conda related errors
+
+1. pip install postgres will install psycopg2 & psycopg2-binary if configuration fails
+
