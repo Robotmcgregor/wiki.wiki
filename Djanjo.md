@@ -38,3 +38,8 @@ DATABASES = {
 
 1. pip install postgres will install psycopg2 & psycopg2-binary if configuration fails
 
+
+# Running app
+
+python manage.py runserver
+
