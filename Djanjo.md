@@ -36,6 +36,8 @@ INSTALLED_APPS = [
     "app_two"
 ]
 
+5. call python manage.py runaserver
+
 
 ### Configure PostgreSQL
 
