@@ -46,6 +46,29 @@ INSTALLED_APPS = [
 4. in project/settings.py import os
 5. CREATE TEMPLATE DIR PATH <- TEMPLATE_DIR = os.path.join(BASE_DIR , 'templates')
 6. Add TEMPLATE_DIR to TEMPLATES dictionary <- "DIRS": [TEMPLATE_DIR, ],
+7. create app urls.pt <- project/app_name create urls.py
+8. enter in new urls.py
+
+from django.urls import path
+from app_two import views
+
+urlpatterns = [
+    path(r"", views.help, name="help"),
+               ]
+
+9. update project urls.py
+from django.contrib import admin
+from django.urls import path
+from django.conf.urls import include
+from app_two import views
+
+urlpatterns = [
+    path("admin/", admin.site.urls),
+    path(r'', views.index, name='index'),
+    path(r'help/',include('app_two.urls'))
+]
+
+
 
 ### Configure PostgreSQL
 
