@@ -68,6 +68,18 @@ urlpatterns = [
     path(r'help/',include('app_two.urls'))
 ]
 
+### Add static images
+1. create a project/static sub dir
+2. create a project/static/images sub dir
+3. tell Django about the new sub dirs in settings.py <- static_dir = os.path.join(BASE_DIR, "static")
+4. Add a static files list to settings.py <- 
+STATICFILES_DIRS = [
+    static_dir,
+    ]
+5. Add.jpg file to images dir
+
+
+
 
 
 ### Configure PostgreSQL
