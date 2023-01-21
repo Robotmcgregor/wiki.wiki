@@ -11,6 +11,26 @@
 
 python manage.py startapp app_name
 
+### create view 
+
+1. app/views.py
+
+from django.http import HttpResponse
+
+
+### Create your views here.
+
+def index(request):
+    return HttpResponse('<em>My Response</em>')
+
+### Link views on project/urls.py
+from app_two import views
+
+urlpatterns = [path(r'', views.index, name='index'),
+    path("admin/", admin.site.urls),
+]
+
+
 ### Configure PostgreSQL
 
 1. Within the projects settings.py file update the DATABASE dictionary.
