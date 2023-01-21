@@ -7,6 +7,10 @@
    - python manage.py migrate - (You may not need to apply a migrate - migrating a database)
    - python manage.py runserver
 
+## Create an app withinproject.
+
+python manage.py startapp app_name
+
 ### Configure PostgreSQL
 
 1. Within the projects settings.py file update the DATABASE dictionary.
