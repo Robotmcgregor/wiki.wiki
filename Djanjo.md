@@ -38,6 +38,14 @@ INSTALLED_APPS = [
 
 5. call python manage.py runaserver
 
+### Conect to an HTML template
+
+1. Create a template project/folder
+2. Create an app folder  project/template/app_name
+3. create an inxex.html file project/template/app_name/index.html
+4. in project/settings.py import os
+5. CREATE TEMPLATE DIR PATH <- TEMPLATE_DIR = os.path.join(BASE_DIR , 'templates')
+6. Add TEMPLATE_DIR to TEMPLATES dictionary <- "DIRS": [TEMPLATE_DIR, ],
 
 ### Configure PostgreSQL
 
