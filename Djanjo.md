@@ -17,17 +17,23 @@ python manage.py startapp app_name
 
 from django.http import HttpResponse
 
-
-### Create your views here.
+2.  Create your views here.
 
 def index(request):
     return HttpResponse('<em>My Response</em>')
 
-### Link views on project/urls.py
+3. Link views on project/urls.py
 from app_two import views
 
 urlpatterns = [path(r'', views.index, name='index'),
     path("admin/", admin.site.urls),
+]
+
+4. Add to project/settings/py
+# Application definition
+
+INSTALLED_APPS = [
+    "app_two"
 ]
 
 
